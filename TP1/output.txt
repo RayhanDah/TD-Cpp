@@ -1,0 +1,76 @@
+\2A IR\SEM 7\C++\TP1> .\tp1.exe
+
+
+
+Hadi is activating a Pokemon Card: Pikachu
+Hadi is attaching Energy Card of type Electric to the Pokemon Pikachu
+Hadi is attaching Energy Card of type Electric to the Pokemon Pikachu
+
+Bench cards for Player Hadi:
+Trainer Card - Name: Ash, Effect: heal all your action pokemon
+
+Action cards for Player Hadi:
+Pokemon Card - Name: Pikachu, Type: Electric, Evolution Level: 2 of the family "Pikachu, HP: 100"
+Attacks:
+Attack #0:
+Attack cost: 2
+Attack current energy storage: 2
+Attack description: thunder bolt
+Attack damage: 20
+Attack #1:
+Attack cost: 3
+Attack current energy storage: 2
+Attack description: thunder storm
+Attack damage: 30
+Germain is activating a Pokemon Card: Bulbasaur
+Germain is attaching Energy Card of type Grass to the Pokemon Bulbasaur
+
+Bench cards for Player Germain:
+Trainer Card - Name: Brock, Effect: heal all your action pokemon
+
+Action cards for Player Germain:
+Pokemon Card - Name: Bulbasaur, Type: Grass, Evolution Level: 1 of the family "Bulbasaur, HP: 100"
+Attacks:
+Attack #0:
+Attack cost: 2
+Attack current energy storage: 1
+Attack description: Leech Seed
+Attack damage: 15
+Attack #1:
+Attack cost: 3
+Attack current energy storage: 1
+Attack description: Vine Whip
+Attack damage: 25
+Only 2 attacks exist.
+Hadi attacking Germain's Pokemon Bulbasaur with the Pokemon Pikachu with its attack: thunder bolt
+Reducing 20 from Germain's Pokemon's HP
+Pokemon Bulbasaur is still alive
+
+Action cards for Player Germain:
+Pokemon Card - Name: Bulbasaur, Type: Grass, Evolution Level: 1 of the family "Bulbasaur, HP: 80"
+Attacks:
+Attack #0:
+Attack cost: 2
+Attack current energy storage: 1
+Attack description: Leech Seed
+Attack damage: 15
+Attack #1:
+Attack cost: 3
+Attack current energy storage: 1
+Attack description: Vine Whip
+Attack damage: 25
+Germain is using the Trainer Card to "heal all your action pokemon"
+
+Action cards for Player Germain:
+Pokemon Card - Name: Bulbasaur, Type: Grass, Evolution Level: 1 of the family "Bulbasaur, HP: 100"
+Attacks:
+Attack #0:
+Attack cost: 2
+Attack current energy storage: 1
+Attack description: Leech Seed
+Attack damage: 15
+Attack #1:
+Attack cost: 3
+Attack current energy storage: 1
+Attack description: Vine Whip
+Attack damage: 25
